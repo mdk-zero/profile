@@ -3,6 +3,7 @@ import { Projects } from "@/components/sections/Projects";
 import { Services } from "@/components/sections/Services";
 import { Experience } from "@/components/sections/Experience";
 import { Activity } from "@/components/sections/Activity";
+import { Blog } from "@/components/sections/Blog";
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
 import { SectionDots } from "@/components/SectionDots";
@@ -24,6 +25,7 @@ export default async function HomePage() {
       <Services />
       <Experience />
       <Activity />
+      <Blog />
       <About />
       <Contact />
       <SectionDots sections={dotSections} />

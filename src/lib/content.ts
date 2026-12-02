@@ -150,6 +150,7 @@ export const sections = [
   { id: "services", label: "Services", nav: true },
   { id: "experience", label: "Experience", nav: true },
   { id: "activity", label: "Activity", nav: true },
+  { id: "blog", label: "Blog", nav: true },
   { id: "about", label: "About", nav: true },
   { id: "contact", label: "Contact", nav: true },
 ] as const;
