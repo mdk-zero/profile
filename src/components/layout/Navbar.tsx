@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, Moon, Search, Sun, X } from "lucide-react";
 import { ResumeButton } from "@/components/ResumeButton";
@@ -97,6 +98,11 @@ export function Navbar() {
                 </a>
               </li>
             ))}
+            <li>
+              <Link href="/blog" className="relative py-2 text-muted transition-colors hover:text-ink">
+                Blog
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -160,6 +166,11 @@ export function Navbar() {
                 </a>
               </li>
             ))}
+            <li>
+              <Link href="/blog" className="flex min-h-12 items-center font-display text-xl font-semibold text-ink">
+                Blog
+              </Link>
+            </li>
             <li className="mt-4 md:hidden">
               <ResumeButton className="w-full" />
             </li>

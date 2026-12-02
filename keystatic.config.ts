@@ -85,10 +85,17 @@ export default config({
       label: "Blog Posts",
       slugField: "title",
       path: "src/content/blog/*",
+      // Without this, Keystatic keeps the body in a separate file and the reader can't
+      // see single-file .mdoc posts. Images go to public/ so they're served as-is.
+      format: { contentField: "content" },
       schema: {
         title: fields.text({ label: "Title" }),
         excerpt: fields.text({ label: "Excerpt" }),
-        coverImage: fields.image({ label: "Cover Image" }),
+        coverImage: fields.image({
+          label: "Cover Image",
+          directory: "public/images/blog",
+          publicPath: "/images/blog/",
+        }),
         publishedAt: fields.date({ label: "Published At" }),
         tags: fields.array(fields.text({ label: "Tag" }), {
           label: "Tags",
@@ -99,7 +106,10 @@ export default config({
           formatting: true,
           dividers: true,
           links: true,
-          images: true,
+          images: {
+            directory: "public/images/blog",
+            publicPath: "/images/blog/",
+          },
         }),
       },
     }),

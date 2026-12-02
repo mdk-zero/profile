@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FaFacebook } from "react-icons/fa";
 import { Icon } from "@/components/Icon";
 import { site } from "@/lib/site";
@@ -15,6 +16,11 @@ export function Footer() {
           <p className="mt-1 text-sm">Built with Next.js, Tailwind CSS and Keystatic.</p>
         </div>
         <ul className="-ml-2.5 flex items-center gap-1 sm:ml-0">
+          <li>
+            <Link href="/blog" className="flex h-10 items-center px-2.5 transition-colors hover:text-blue">
+              Blog
+            </Link>
+          </li>
           <li>
             <a href={`mailto:${site.email}`} aria-label="Email" className={iconLink}>
               <Icon name="mail" />

@@ -3,7 +3,6 @@ import { Red_Hat_Display, Red_Hat_Text } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import { LayoutWrapper } from "@/components/LayoutWrapper";
 
 // Headings and body come from the Red Hat superfamily: open-source type from the Linux world.
 const display = Red_Hat_Display({
@@ -77,7 +76,7 @@ export default function RootLayout({
       </head>
       <body className={cn("min-h-screen", display.variable, text.variable)}>
         <ThemeProvider>
-          <LayoutWrapper>{children}</LayoutWrapper>
+          {children}
         </ThemeProvider>
       </body>
     </html>
